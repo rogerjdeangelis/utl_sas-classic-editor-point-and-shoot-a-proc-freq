@@ -1,0 +1,14 @@
+                                                   The FREQ Procedure
+
+Number of Variable Levels
+
+Variable                 Levels
+--------------------------------
+this_is_a_ling_variable_name          2
+
+
+                                                          Cumulative    Cumulative
+this_is_a_ling_variable_name    Frequency    Percent     Frequency      Percent
+-------------------------------------------------------------------------------------
+F                                       9     47.37            9        47.37
+M                                      10     52.63           19       100.00

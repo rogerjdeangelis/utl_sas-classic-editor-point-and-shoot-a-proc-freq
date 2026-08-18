@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_frq_point_and_shoot",
+  "source_file": "utl_sas-classic-editor-point-and-shoot-a-proc-freq.sas",
+  "source_blob_sha": "572a1bba59dff58887fe29644bd9e061c2311cbe",
+  "source_commit": "5f8871f2db77d721df2086eacdadfd861799f49a",
+  "notes": "Source file documents a classic SAS Display Manager point-and-shoot keyboard technique (highlight a variable name, paste to the command line, prefix with the 'frq' line-command abbreviation, hit enter) that is Display Manager's interactive shortcut for running PROC FREQ on the highlighted variable. That line-command itself isn't transcribable SAS syntax, but the DATA step it operates on is reproduced verbatim from the source, and the PROC FREQ call reconstructs exactly the operation the source's own worked-example output documents (Number of Variable Levels table with Levels=2; frequency table F=9/47.37%, M=10/52.63%). Verified against SAS 9.4 PROC FREQ docs that NLEVELS is a PROC FREQ statement option (not a TABLES statement option) before finalizing the script. No Jenner defect found; output matches the source's documented expected result exactly and is reproducible across repeated POSTs."
+}
